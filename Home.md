@@ -1,6 +1,6 @@
 Welcome to the aup wiki!
 
-TODO
+> TODO
 
 ### Comments
 
@@ -47,7 +47,7 @@ switch (x)
 |  z -> print(5)
 ```
 
-Classes
+### Classes
 ```js
 class Dog(name) {
     :name = name

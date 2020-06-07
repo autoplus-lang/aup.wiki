@@ -16,6 +16,13 @@ Welcome to the aup wiki!
 */
 ```
 
+### Variables
+```go
+var a = 10
+var b = 20
+c = "Hello"
+```
+
 ### Functions
 ```go
 func add(a, b) {
@@ -26,7 +33,9 @@ func add2(a, b, &r) {
     r = a + b
 }
 
-var add3(a, b) => a + b
+func add3(a, b) = a + b
+
+var add4 = (a, b) => a + b
 ```
 
 ### Branches
@@ -50,13 +59,13 @@ switch (x)
 ### Classes
 ```js
 class Dog(name) {
-    :name = name
-    :say => print('woof..' + :name)
+    :m_name = name
+    :say() => print('woof..' + :m_name)
 }
 
 class LoudDog(name) : Dog {
     ::(name)
-    :say => print('I\'m ' + :name + ', a loud dog')
+    :say() => print('I\'m ' + :m_name + ', a loud dog')
 }
 
 ```
